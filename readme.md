@@ -1,4 +1,5 @@
-## Heyoo eryone, welcome to my guide
+## Welcome to Git!
 
 - Yo, Johnny here!
+- This is coming from 'dev-adrian'
 - I'm adding this from 'feature-brand'
